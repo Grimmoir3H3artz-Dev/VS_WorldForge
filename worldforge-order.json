@@ -1,0 +1,26 @@
+{
+  "priority_order": [
+    "accessibilitytweaks",
+    "autowalkextended",
+    "danatweaks",
+    "extrainfo",
+    "freedomunits",
+    "healthbar",
+    "hudclock",
+    "immersivetpscamera",
+    "itempickuphighlighter",
+    "itempickupnotifier",
+    "jsonpatcheslib",
+    "mobsradar",
+    "playerstatusstrip",
+    "statushud",
+    "statushudcont",
+    "tsearch",
+    "vintagetweaks",
+    "vsimgui",
+    "configlib",
+    "particlesplus",
+    "zoombuttonreborn"
+  ],
+  "disabled_mods": []
+}
